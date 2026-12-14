@@ -1,0 +1,99 @@
+{
+    "manifest_version": 3,
+    "name": "VNPT HIS Smart Scanner",
+    "version": "5.1.0",
+    "description": "VNPT HIS Smart Scanner v5.1.0 - Local-First Workflow Automation",
+    "permissions": [
+        "activeTab",
+        "scripting",
+        "storage"
+    ],
+    "background": {
+        "service_worker": "background.js"
+    },
+    "host_permissions": [
+        "https://bvdongthap.vncare.vn/*",
+        "https://generativelanguage.googleapis.com/*"
+    ],
+    "action": {
+        "default_popup": "popup.html",
+        "default_title": "VNPT HIS Smart Scanner v5.1.0"
+    },
+    "content_scripts": [
+        {
+            "matches": [
+                "https://bvdongthap.vncare.vn/*"
+            ],
+            "js": [
+                "modules/config.js",
+                "modules/logger.js",
+                "modules/selectors.js",
+                "modules/messaging.js",
+                "modules/menu-manager.js",
+                "modules/row-observer.js",
+                "modules/ai/audit-logger.js",
+                "modules/ai/gemini-api.js",
+                "modules/ai/ui-injector.js",
+                "modules/scan-flow.js",
+                "modules/storage.js",
+                "modules/shortcuts.js",
+                "modules/realtime.js",
+                "modules/dashboard.js",
+                "modules/ui.js",
+                "modules/integration.js",
+                "modules/export.js",
+                "modules/settings.js",
+                "modules/notification.js",
+                "modules/store.js",
+                "modules/history.js",
+                "modules/nutrition.js",
+                "content.js"
+            ],
+            "css": [
+                "styles.css"
+            ],
+            "run_at": "document_end",
+            "all_frames": true
+        }
+    ],
+    "web_accessible_resources": [
+        {
+            "resources": [
+                "injected.js",
+                "injected/token-capture.js",
+                "injected/ajax-interceptor.js",
+                "injected/grid-hook.js",
+                "injected/api-bridge.js",
+                "nutrition-iframe-helper.js",
+                "history-iframe-helper.js",
+                "icd-a00-b99.js",
+                "icd-c00-d48.js",
+                "icd-d50-d89.js",
+                "icd-e00-e90.js",
+                "icd-f00-f99.js",
+                "icd-g00-g99.js",
+                "icd-h00-h59.js",
+                "icd-h60-h95.js",
+                "icd-i00-i99.js",
+                "icd-j00-j99.js",
+                "icd-k00-k93.js",
+                "icd-l00-l99.js",
+                "icd-m00-m99.js",
+                "icd-n00-n99.js",
+                "icd-o00-o99.js",
+                "icd-p00-p96.js",
+                "icd-q00-q99.js",
+                "icd-r00-r99.js",
+                "icd-s00-t98.js",
+                "icd-u00-u99.js",
+                "icd-v01-y98.js",
+                "icd-z00-z99.js",
+                "icd-mapping.js",
+                "styles.css"
+            ],
+            "matches": [
+                "https://bvdongthap.vncare.vn/*"
+            ]
+        }
+    ]
+}

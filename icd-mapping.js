@@ -1,0 +1,26 @@
+window.ICD_MAPPING = Object.assign(
+    {},
+    window.ICD_A00_B99 || {},
+    window.ICD_C00_D48 || {},
+    window.ICD_D50_D89 || {},
+    window.ICD_E00_E90 || {},
+    window.ICD_F00_F99 || {},
+    window.ICD_G00_G99 || {},
+    window.ICD_H00_H59 || {},
+    window.ICD_H60_H95 || {},
+    window.ICD_I00_I99 || {},
+    window.ICD_J00_J99 || {},
+    window.ICD_K00_K93 || {},
+    window.ICD_L00_L99 || {},
+    window.ICD_M00_M99 || {},
+    window.ICD_N00_N99 || {},
+    window.ICD_O00_O99 || {},
+    window.ICD_P00_P96 || {},
+    window.ICD_Q00_Q99 || {},
+    window.ICD_R00_R99 || {},
+    window.ICD_S00_T98 || {},
+    window.ICD_U00_U99 || {},
+    window.ICD_V01_Y98 || {},
+    window.ICD_Z00_Z99 || {}
+);
+console.log('[VNPT-Helper] Đã nạp thành công ' + Object.keys(window.ICD_MAPPING).length + ' mã ICD.');

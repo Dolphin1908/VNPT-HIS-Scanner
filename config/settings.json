@@ -1,0 +1,10 @@
+{
+    "scanTimeout": 5000,
+    "apiTimeout": 8000,
+    "autoScan": true,
+    "vitalsDisplay": true,
+    "historySummary": true,
+    "templateAutofill": true,
+    "darkMode": false,
+    "aiEnabled": false
+}

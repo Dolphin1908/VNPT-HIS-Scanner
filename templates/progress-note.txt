@@ -1,0 +1,8 @@
+Bệnh nhân {AGE} tuổi.
+Vào viện vì: {REASON}
+
+Quá trình điều trị:
+{TIMELINE}
+
+Hiện tại:
+{CURRENT_STATUS}

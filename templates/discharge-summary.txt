@@ -1,0 +1,6 @@
+TỔNG KẾT BỆNH ÁN
+
+1. Lý do vào viện: {REASON}
+2. Quá trình bệnh lý: {TIMELINE}
+3. Tình trạng lúc ra viện: {CURRENT_STATUS}
+4. Hướng điều trị tiếp theo: {FOLLOW_UP}

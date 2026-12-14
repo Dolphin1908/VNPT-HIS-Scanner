@@ -1,0 +1,14 @@
+{
+    "patientGrid": "#grdBenhNhan",
+    "patientRows": "#grdBenhNhan tbody tr",
+    "weightField": "#textfield_1535",
+    "heightField": "#textfield_1536",
+    "pulseField": "#textfield_1530",
+    "temperatureField": "#textfield_1531",
+    "bloodPressureMaxField": "#textfield_1532",
+    "bloodPressureMinField": "#textfield_1533",
+    "respirationField": "#textfield_1534",
+    "tabB": "#tabB_id",
+    "dischargeStatus": "#discharge_status_field_id",
+    "historyFormButton": "#btnHistoryForm"
+}
